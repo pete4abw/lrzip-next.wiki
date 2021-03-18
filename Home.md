@@ -3,11 +3,11 @@
 Here will be expanded documentation and thoughts on design decisions made.
 
 ## Why lrzip-next?
-Since 2019, I have been making enhancements to [lrzip](https://github.com/ckolivas/lrzip) outside of the main branch. The goal was to keep improving **lrzip**. These enhancements, broadly, fall into only a few categories.
+I have been involved with the **lrzip** project since 2007, version 0.19! My initial contributions centered on upgrading the LZMA SDK, multi-threading, and assembler integration. Since 2019, I have been making enhancements to [lrzip](https://github.com/ckolivas/lrzip) outside of the main branch. The goal was to keep improving **lrzip**. These enhancements, broadly, fall into these categories.
 ### Significant changes
-* Update LZMA and ZPAQ SDK (this includes an x86_64 ASM Decompressor for lzma)
+* Update LZMA SDK (19.00) and ZPAQ SDK (7.15) (this includes an x86_64 ASM Decompressor for lzma)
 * Revise computational algorithm for setting block sizes that are passed to back-end compressors to favor larger blocks over more threads
-* Add pre-compression filtering
+* Add pre-compression BCJ (Branch-Call-Jump) and Delta filtering
 * Add ability to set LZMA Dictionary sizes
 * Add ability to set rzip compression level separately
 * Fine tuning ZPAQ compression to pass 3 method parameters to compressor
@@ -22,10 +22,10 @@ Since 2019, I have been making enhancements to [lrzip](https://github.com/ckoliv
 * Creation of a dialog-based front-end for lrzip, [lrzip-fe](https://github.com/pete4abw/lrzip-fe) which can be pulled as a sub-module
 * Precise versioning that reflects git revision and commit (Note: This breaks downloading a zip file from git), git pull/fetch/clone must be used).
 
-Along the way, bugs and CVEs were corrected. Every attempt is made to include fixes and changes to the main branch, but this is not a fork of lrzip. It's a standalone project.
+Along the way, bugs and CVEs were corrected. Every attempt is made to include fixes and changes to the main branch, but this is not a fork of lrzip anymore. It's a standalone project.
 
 As my fixes and enhancements piled up, **lrzip-next** diverged to a point that merging the changes with the main branch became impossible.
 
 These pages will explain some of the changes in detail, and why they were made, the intended benefits, with code snippets.
 
-Please feel free to contribute and help improve **lrzip-next**. Currently, there are no plans to have any of these changes integrated into the main lrzip repository.
+Please feel free to contribute, submit bugs, comment, make suggestions, and help improve **lrzip-next**. Currently, there are no plans to have any of these changes integrated into the main lrzip repository.
