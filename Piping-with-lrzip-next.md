@@ -1,4 +1,4 @@
-# Piping with lrzip-next
+# Pipes and `lrzip-next`
 
 **lrzip-next** is able to receive input from a pipe as well as output to a file, stdout, or another program. An interesting artifact of this is memory usage.
 
@@ -8,11 +8,11 @@
 
 Generally, **lrzip-next** will reserve 2/3 of total ram for a compression window. When STDIN is used it will reserve 1/3 of ram for the compression window. When both STDIN and STDOUT are used, it will reserve 1/6 of total ram for a the compression window.  
 
+## Compression
 So, when a command like this is used,  
 
 `tar -I "lrzip-next [*lrzip options*]" -cf *file.tar.lrz* [ *tar options* ] tar files/directories`    
 
-## Compression
 **lrzip-next** will reserve 1/6 of total ram for a compression window since both STDIN and STDOUT are used. On a 16GB system, **lrzip-next** reports  
 `Heuristically Computed Compression Window: 26 = 2600MB`  
 
@@ -21,7 +21,7 @@ If, on the other hand, we pipe tar to **lrzip-next**, a larger window is reserve
 `tar -cf- file/directories | lrzip-next [lrzip options] -o lrzip-file.lrz` Note, the `-o file.lrz` option is critical.   
 Heuristically Computed Compression Window: 52 = 5200MB
 
-And filnally with no STDIN or STDOUT (i.e. standard usage), **lrzip-next** will use the most ram for its compression window.
+And filnally with no STDIN or STDOUT (i.e. standard usage), **lrzip-next** will use the most ram for its compression window.  
 Heuristically Computed Compression Window: 105 = 10500MB
 
 ## Decompression
