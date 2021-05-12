@@ -8,7 +8,8 @@ April 2021
 [About](https://github.com/pete4abw/lrzip-next/wiki/About)\
 [No More 7/9 Compression Level Limits](https://github.com/pete4abw/lrzip-next/wiki/No-More-Compression-Level-Limits-for-LZMA)\
 [Threshold Limits](https://github.com/pete4abw/lrzip-next/wiki/Threshold-Compressibility-Testing)\
-[Using `tar` with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Using-tar-with-lrzip-next)
+[Using `tar` with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Using-tar-with-lrzip-next)\
+[Piping with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)
 ### Low-Level Stuff
 [What we pass to LZMA](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-LZMA-Backend)\
 [What we pass to ZPAQ](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-ZPAQ-Backend)
