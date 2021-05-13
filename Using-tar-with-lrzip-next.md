@@ -35,3 +35,5 @@ verbosity | -v[v]
 change directory | -C dirname
 absolute names (don't strip leading '\') | -P
 strip leading components | --strip-components=##
+
+See also [Piping with lrzip-next](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)
