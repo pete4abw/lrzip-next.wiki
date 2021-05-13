@@ -13,6 +13,8 @@ I have been involved with the **lrzip** project since 2007, version 0.19! My ini
 * Fine tuning ZPAQ compression to pass 3 method parameters to compressor
 * Validation of file prior to decompression/testing
 * One-byte change to the magic header to account for filtering. This breaks compatibility with **lrzip** v0.6xx.
+*  Substitute libgcrypt functions for separate sources for **md5** and **sha512** hash functions, and **aes 128 bit** encryption.  
+(This will allow for future bug fixes and possibly using different encryption methods through a standard library.) 
 
 ### Other changes include
 * Updating help and info output to make it more clear what options are
