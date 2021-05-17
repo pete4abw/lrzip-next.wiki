@@ -26,7 +26,7 @@ Heuristically Computed Compression Window: 105 = 10500MB
 
 ## Decompression
 
-Decompression is not as impacted by memory constraints. But it is performed in the same way.
+Decompression is not as impacted by memory## constraints. But it is performed in the same way.
 
 `lrzip-next -d -o- | tar -xf- files/directories` where `-o-` is output to STDOUT by **lrzip-next** and `-xf-` is read from STDIN by **tar**.
 
@@ -35,3 +35,6 @@ Both tar and lrzip-next can use verbosity options. With tar, a listing of conten
 `lrzip-next -d -o- | tar -tf- files/directories` where `-o-` is output to STDOUT by **lrzip-next** and `-tf-` is read from STDIN by **tar**.
 
 Or, the usage with ``tar -I "lrzip-next" -xf file.tar.lrz` as described in [Using tar with lrzip-next](https://github.com/pete4abw/lrzip-next/wiki/Using-tar-with-lrzip-next).
+
+## Addendum
+`lrzcat tarfile.tar.lrz | tar -tf-` can be used to list tarfiles stored with `lrzip-next`. A nice convenience. Even if the file is encrypted!
