@@ -10,6 +10,8 @@ April 2021
 [Threshold Limits](https://github.com/pete4abw/lrzip-next/wiki/Threshold-Compressibility-Testing)\
 [Using `tar` with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Using-tar-with-lrzip-next)\
 [Piping with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)
+### Building
+[HOWTO Speed up Compiling](https://github.com/pete4abw/lrzip-next/wiki/Speed-up-Compiling-with-ccache)
 ### Low-Level Stuff
 [What we pass to LZMA](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-LZMA-Backend)\
 [What we pass to ZPAQ](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-ZPAQ-Backend)
