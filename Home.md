@@ -5,7 +5,13 @@ Here will be expanded documentation and thoughts on design decisions made.
 ## Why lrzip-next?
 I have been involved with the **lrzip** project since 2007, version 0.19! My initial contributions centered on upgrading the LZMA SDK, multi-threading, and assembler integration. Since 2019, I have been making enhancements to [lrzip](https://github.com/ckolivas/lrzip) outside of the main branch. The goal was to keep improving **lrzip**. These enhancements, broadly, fall into these categories.
 ### Significant changes
-* Update LZMA SDK (19.00) and ZPAQ SDK (7.15) (this includes an x86_64 ASM Decompressor for lzma)
+### NEW!
+* SCRYPT Key Derivation
+* Smaller Magic Header
+* New Assembler Module for Lz Match Finder
+* LZMA-21.03beta SDK
+### Current Changes
+* Update LZMA SDK (19.00, 21.03beta in testing) and ZPAQ SDK (7.15) (this includes an x86_64 ASM Decompressor for lzma)
 * Revise computational algorithm for setting block sizes that are passed to back-end compressors to favor larger blocks over more threads
 * Add pre-compression BCJ (Branch-Call-Jump) and Delta filtering
 * Add ability to set LZMA Dictionary sizes
