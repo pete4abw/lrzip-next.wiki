@@ -1,3 +1,14 @@
+# Update
+`lrzip-next` now employs the Dictionary coding that `lzma2` uses. This reduces the dictionary set but also streamlines it. The code snippet below is obsolete. Now, dictionary size is set as follows.  
+2^n, 3^n  
+2^(n+1), 3^(n+1)  
+2^(n+2), 3^(n+2)
+
+So if n = 26, and the dictionary size IS 2^26, the dictionary size will be reduced to 3^25.  
+If n = 26, and the dictionary size is 3^26, the dictionary size is reduced to 2^26.  
+
+This allows `lrzip-next` to store dictionary size in 1 byte.
+
 # New Methodology for setting Chunk Sizes
 
 One of the first things I changed in **lrzip-next** was to alter the way that block sizes were computed in the `open_stream_out` function. The methodology (still employed in lrzip) favored having high number of threads, even if it meant reducing individual block sizes. A smaller block size defeats the purpose of **Long Range Zip** since a small block has nothing *long* about it. Depending on the amount of system ram, the old method created some very odd results. Consider...
@@ -33,7 +44,7 @@ MAX_THREADS=current_number_of_threads
 MIN_THREADS=4 or current_number_of_threads, whichever is lower
 While Overhead * Num_Threads > limit_usable_ram
 do
-    Dictionary_Size *= .9
+    Dictionary_Size = lower power of 2^n or 3^n
     Recompute_Overhead()
     for threads = MAX_THREADS; threads > MIN_THREADS; threads--
     do
