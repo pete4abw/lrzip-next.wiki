@@ -7,7 +7,9 @@
 So if n = 26, and the dictionary size IS 2^26, the dictionary size will be reduced to 3^25.  
 If n = 26, and the dictionary size is 3^26, the dictionary size is reduced to 2^26.  
 
-This allows `lrzip-next` to store dictionary size in 1 byte.
+This allows `lrzip-next` to store dictionary size in 1 byte.  
+
+See [Update on LZMA Compression Memory Usage](https://github.com/pete4abw/lrzip-next/wiki/Update-on-LZMA-Compression-Memory-Usage)
 
 # New Methodology for setting Chunk Sizes
 
