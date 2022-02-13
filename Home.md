@@ -6,10 +6,14 @@ Here will be expanded documentation and thoughts on design decisions made.
 I have been involved with the **lrzip** project since 2007, version 0.19! My initial contributions centered on upgrading the LZMA SDK, multi-threading, and assembler integration. Since 2019, I have been making enhancements to [lrzip](https://github.com/ckolivas/lrzip) outside of the main branch. The goal was to keep improving **lrzip**. These enhancements, broadly, fall into these categories.
 ### Significant changes
 ### NEW!
+* 13 Hashing Algoriths (see CURRENT_HASHES file)
+* Add AES 256 Encryption
+* More secure encryption key derivation (breaks compatibility with earlier versions) using SHAKE128 and SHAKE256 Extendable Output Functions (XOF)
+* Improved INFO output which can show Encrypted File info
 * SCRYPT Key Derivation
 * Smaller Magic Header
 * New Assembler Module for Lz Match Finder
-* LZMA-21.03beta SDK
+* LZMA-21.06 SDK
 ### Current Changes
 * Update LZMA SDK (19.00, 21.03beta in testing) and ZPAQ SDK (7.15) (this includes an x86_64 ASM Decompressor for lzma)
 * Revise computational algorithm for setting block sizes that are passed to back-end compressors to favor larger blocks over more threads
