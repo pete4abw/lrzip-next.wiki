@@ -19,5 +19,7 @@ April 2021
 [Computing Memory Overhead](https://github.com/pete4abw/lrzip-next/wiki/Computations-for-Memory-Overhead-Required-for-LZMA-and-ZPAQ)\
 [Increasing Block Sizes to Compress](https://github.com/pete4abw/lrzip-next/wiki/Chunk-Block-Size-vs-Number-of-Threads)\
 [LZMA2 Dictionary Sizes **NEW**](https://github.com/pete4abw/lrzip-next/wiki/Update-on-LZMA-Compression-Memory-Usage)
+### Data Compression Corpora
+[Sources for data compression test data](https://github.com/pete4abw/lrzip-next/wiki/Data Compression Corpora)
 ### IMPORTANT - Warnings, Bugs, etc.
 [ZPAQ Corrupt Archives](https://github.com/pete4abw/lrzip-next/wiki/ZPAQ-Corrupt-File-Bug)
