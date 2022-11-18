@@ -12,6 +12,7 @@ April 2021
 [Piping with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)
 ### Building
 [HOWTO Speed up Compiling](https://github.com/pete4abw/lrzip-next/wiki/Speed-up-Compiling-with-ccache)
+[Feature added: Debugging](https://github.com/pete4abw/lrzip-next/wiki/Feature-added:-DEBUGGING)
 ### Low-Level Stuff
 [What we pass to LZMA](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-LZMA-Backend)\
 [What we pass to ZPAQ](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-ZPAQ-Backend)
