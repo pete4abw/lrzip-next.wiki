@@ -6,6 +6,7 @@ Here will be expanded documentation and thoughts on design decisions made.
 I have been involved with the **lrzip** project since 2007, version 0.19! My initial contributions centered on upgrading the LZMA SDK, multi-threading, and assembler integration. Since 2019, I have been making enhancements to [lrzip](https://github.com/ckolivas/lrzip) outside of the main branch. The goal was to keep improving **lrzip**. These enhancements, broadly, fall into these categories.
 ### Significant changes
 ### NEW!
+* BZIP3 backend compression
 * 13 Hashing Algoriths (see CURRENT_HASHES file)
 * Add AES 256 Encryption
 * More secure encryption key derivation (breaks compatibility with earlier versions) using SHAKE128 and SHAKE256 Extendable Output Functions (XOF)
