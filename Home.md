@@ -7,6 +7,7 @@ I have been involved with the **lrzip** project since 2007, version 0.19! My ini
 ### Significant changes
 ### NEW!
 * BZIP3 backend compression
+* Ability to store an archive Comment (-C)
 * 13 Hashing Algoriths (see CURRENT_HASHES file)
 * Add AES 256 Encryption
 * More secure encryption key derivation (breaks compatibility with earlier versions) using SHAKE128 and SHAKE256 Extendable Output Functions (XOF)
@@ -14,17 +15,16 @@ I have been involved with the **lrzip** project since 2007, version 0.19! My ini
 * SCRYPT Key Derivation
 * Smaller Magic Header
 * New Assembler Module for Lz Match Finder
-* LZMA-21.06 SDK
+* LZMA-22.01 SDK
 ### Current Changes
-* Update LZMA SDK (19.00, 21.03beta in testing) and ZPAQ SDK (7.15) (this includes an x86_64 ASM Decompressor for lzma)
 * Revise computational algorithm for setting block sizes that are passed to back-end compressors to favor larger blocks over more threads
 * Add pre-compression BCJ (Branch-Call-Jump) and Delta filtering
 * Add ability to set LZMA Dictionary sizes
 * Add ability to set rzip compression level separately
 * Fine tuning ZPAQ compression to pass 3 method parameters to compressor
 * Validation of file prior to decompression/testing
-* One-byte change to the magic header to account for filtering. This breaks compatibility with **lrzip** v0.6xx.
-*  Substitute libgcrypt functions for separate sources for **md5** and **sha512** hash functions, and **aes 128 bit** encryption.  
+* Update magic header for bzip3 and comments
+* Substitute libgcrypt functions for separate sources for **md5** and **sha512** hash functions, and **aes 128 bit** encryption.  
 (This will allow for future bug fixes and possibly using different encryption methods through a standard library.) 
 
 ### Other changes include
