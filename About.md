@@ -3,5 +3,5 @@ I have been involved with the **lrzip** project since 2007. I contributed from a
 **lrzip** is a groundbreaking program, one that I support wholeheartedly. My goal here is to push it along to version 1.00. Features here may never get integrated into the main branch, but that is ok. This is bleeding edge **lrzip-next** and I am content to move this along at its own pace with its own goals.
 
 Peter Hyman  
-pete@peterhyman  
+pete@peterhyman.com
 Maintainer of **lrzip-next**
