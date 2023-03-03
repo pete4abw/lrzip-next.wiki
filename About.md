@@ -2,6 +2,13 @@ I have been involved with the **lrzip** project since 2007. I contributed from a
 
 **lrzip** is a groundbreaking program, one that I support wholeheartedly. My goal here is to push it along to version 1.00. Features here may never get integrated into the main branch, but that is ok. This is bleeding edge **lrzip-next** and I am content to move this along at its own pace with its own goals.
 
+### Thanks
+* **lrzip** is the creation of Con Kolivas. The project is located [here](https://github.com/ckolivas/lrzip).  
+* **rzip** is the creation of Andrew Tridgell. Rzip is no longer maintained. The project is located [here](https://rzip.samba.org/).  
+* **lzma** is the creation of Igor Pavlov. The project is located [here](https://sourceforge.net/projects/sevenzip/).  
+* **zpaq** is the creation of Matt Mahoney. The project is located [here](https://mattmahoney.net/dc/zpaq.html).  
+* **bzip3** is the creation of Kamila Szewczyk. The project is located [here](https://github.com/kspalaiologos/bzip3).  
+
 Peter Hyman  
 pete@peterhyman.com  
 Maintainer of **lrzip-next**
