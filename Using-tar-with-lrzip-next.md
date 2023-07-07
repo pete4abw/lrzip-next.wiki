@@ -14,7 +14,7 @@ where the **lrzip-next** commands are surrounded by *quotes*. Create and Decompr
 
 lrzip-next function|lrzip-next command
 -------------------|------------------
-compression methods | --lzma, bzip, gzip, rzip, lzo, zpaq
+compression methods | --lzma, bzip, gzip, rzip, lzo, zpaq, bzip3, zstd
 compression levels | -L [1-9]
 rzip compression level | -R [1-9]
 turn off threshold testing | -T
