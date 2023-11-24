@@ -38,4 +38,4 @@ lzma | 23,973,472 | 22.340 | 23,973,472 | 53.870 | 0.000% | -141.137%
 zpaq | 20,639,397 | 110.910 | 20,260,994 | 190.590 | 1.833% | -71.842%
 zstd | 26,436,347 | 9.950 | 25,833,383 | 68.320 | 2.281% | -586.633%
 
-Here, with the exception of **zpaq** and **zstd** there is little benefit with a binary/random file. From a time perspective, there is a significant time penalty for around a 2% compression benefit.
+Here, with the exception of **zpaq** and **zstd** there is little benefit with a binary/random file when using **-p1**. From a time perspective, there is a significant time penalty for around a 2% compression benefit.
