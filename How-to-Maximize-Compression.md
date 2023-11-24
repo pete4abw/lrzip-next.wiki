@@ -1,4 +1,4 @@
-Normally, using **level 9** compression will yield the best results regardless of compression method. Sometimes, with text files, results may differ among levels, but that cannot be anticipated. **ZPAQ** while slow, will notmally provide the best compression at level 9, but will be slow. With binary files, using one of the binary filters -- x86, arm, etc. which use Branch Call Jump analysis to improve compression, will improve results
+Normally, using **level 9** compression will yield the best results regardless of compression method. Sometimes, with text files, results may differ among levels, but that cannot be anticipated. **ZPAQ** will notmally provide the best compression at level 9, but will be slow. With binary files, using one of the binary filters -- x86, arm, etc. which use Branch Call Jump analysis to improve compression, will improve results
 
 However, one setting above all can really improve results. That is **-p1** which will inhibit multi-threading and allow the largest possible block size to be compressed. Using **-p1** for decompression is not beneficial and will only slow things down.
 
