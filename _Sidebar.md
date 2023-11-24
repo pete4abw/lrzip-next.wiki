@@ -19,7 +19,7 @@ April 2021
 [What we pass to BZIP3](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-BZIP3-Backend) \
 [What we pass to ZSTD](https://github.com/pete4abw/lrzip-next/wiki/What-we-pass-to-ZSTD-Backend)
 ### Lower-Level Stuff
-[Computing Memory Overhead](https://github.com/pete4abw/lrzip-next/wiki/Computations-for-Memory-Overhead-Required-for-LZMA-and-ZPAQ)\
+[Computing Memory Overhead](https://github.com/pete4abw/lrzip-next/wiki/Computations-for-Memory-Overhead-Required-for-LZMA,-ZPAQ,-and-BZIP3)\
 [Increasing Block Sizes to Compress](https://github.com/pete4abw/lrzip-next/wiki/Chunk-Block-Size-vs-Number-of-Threads)\
 [LZMA2 Dictionary Sizes **NEW**](https://github.com/pete4abw/lrzip-next/wiki/Update-on-LZMA-Compression-Memory-Usage)
 ### Data Compression Corpora
