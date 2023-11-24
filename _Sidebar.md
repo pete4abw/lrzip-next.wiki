@@ -1,6 +1,6 @@
 <!-- Ordered Sidebar for lrzip-next wiki
 Peter Hyman
-April 2021
+November 2023
 -->
 
 ## LRZIP-NEXT Wiki Menu
@@ -9,7 +9,8 @@ April 2021
 [No More 7/9 Compression Level Limits](https://github.com/pete4abw/lrzip-next/wiki/No-More-Compression-Level-Limits-for-LZMA)\
 [Threshold Limits](https://github.com/pete4abw/lrzip-next/wiki/Threshold-Compressibility-Testing)\
 [Using `tar` with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Using-tar-with-lrzip-next)\
-[Piping with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)
+[Piping with `lrzip-next`](https://github.com/pete4abw/lrzip-next/wiki/Piping-with-lrzip-next)\
+[How to Maximize Compression](https://github.com/pete4abw/lrzip-next/wiki/How-to-Maximize-Compression)\
 ### Building
 [HOWTO Speed up Compiling](https://github.com/pete4abw/lrzip-next/wiki/Speed-up-Compiling-with-ccache)\
 [Feature added: Debugging](https://github.com/pete4abw/lrzip-next/wiki/Feature-added:-DEBUGGING)
