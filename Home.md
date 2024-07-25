@@ -16,7 +16,7 @@ I have been involved with the **lrzip** project since 2007, version 0.19! My ini
 * SCRYPT Key Derivation
 * Smaller Magic Header
 * New Assembler Module for Lz Match Finder
-* LZMA - Keeping current with the SDK (currently 23.01)
+* LZMA - Keeping current with the SDK (currently 24.07)
 ### Current Changes
 * Revise computational algorithm for setting block sizes that are passed to back-end compressors to favor larger blocks over more threads
 * Add pre-compression BCJ (Branch-Call-Jump) and Delta filtering
