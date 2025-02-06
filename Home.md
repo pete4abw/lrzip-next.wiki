@@ -35,6 +35,7 @@ I have been involved with the **lrzip** project since 2007, version 0.19! My ini
 * Optimize use of memory overhead
 * Creation of a dialog-based front-end for lrzip, [lrzip-fe](https://github.com/pete4abw/lrzip-fe) which can be pulled as a sub-module
 * Precise versioning that reflects git revision and commit (Note: This breaks downloading a zip file from git), git pull/fetch/clone must be used).
+* Add `--costfactor=N` option to enable fine-tuning of SCRYPT key derivation. Useful in smaller systems. Magic header updated to accomodate.
 
 Along the way, bugs and CVEs were corrected. Every attempt is made to include fixes and changes to the main branch, but this is not a fork of lrzip anymore. It's a standalone project.
 
