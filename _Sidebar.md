@@ -22,7 +22,8 @@ November 2023
 ### Lower-Level Stuff
 [Computing Memory Overhead](https://github.com/pete4abw/lrzip-next/wiki/Computations-for-Memory-Overhead-Required-for-LZMA,-ZPAQ,-and-BZIP3)\
 [Increasing Block Sizes to Compress](https://github.com/pete4abw/lrzip-next/wiki/Chunk-Block-Size-vs-Number-of-Threads)\
-[LZMA2 Dictionary Sizes **NEW**](https://github.com/pete4abw/lrzip-next/wiki/Update-on-LZMA-Compression-Memory-Usage)
+[LZMA2 Dictionary Sizes **NEW**](https://github.com/pete4abw/lrzip-next/wiki/Update-on-LZMA-Compression-Memory-Usage) \
+[Setting Cost Factor **NEW**](https://github.com/pete4abw/lrzip-next/wiki/Costfactor-tuning-for-SCRYPT-Key-Derivation
 ### Data Compression Corpora
 [Sources for data compression test data](https://github.com/pete4abw/lrzip-next/wiki/Data-Compression-Corpora)
 ### IMPORTANT - Warnings, Bugs, etc.
