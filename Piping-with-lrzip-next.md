@@ -13,16 +13,16 @@ So, when a command like this is used,
 
 `tar -I "lrzip-next [*lrzip options*]" -cf *file.tar.lrz* [ *tar options* ] tar files/directories`    
 
-**lrzip-next** will reserve 1/6 of total ram for a compression window since both STDIN and STDOUT are used. On a 16GB system, **lrzip-next** reports  
+**lrzip-next** will reserve 1/6 of total ram for a compression window since both STDIN and STDOUT are used. On a 16GB system, **lrzip-next** reports:  
 `Heuristically Computed Compression Window: 26 = 2600MB`  
 
-If, on the other hand, we pipe tar to **lrzip-next**, a larger window is reserved, as in this command using a pipe  
+If, on the other hand, we pipe tar to **lrzip-next**, a larger window is reserved, as in this command using a pipe. 
 
 `tar -cf- file/directories | lrzip-next [lrzip options] -o lrzip-file.lrz` Note, the `-o file.lrz` option is critical.   
-Heuristically Computed Compression Window: 52 = 5200MB
+`Heuristically Computed Compression Window: 52 = 5200MB`
 
 And finally with no STDIN or STDOUT (i.e. standard usage), **lrzip-next** will use the most ram for its compression window.  
-Heuristically Computed Compression Window: 105 = 10500MB
+`Heuristically Computed Compression Window: 105 = 10500MB`
 
 ## Decompression
 
